@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORBAAT | Premium Fragrances</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- SVG Icons (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p>Complimentary shipping on all orders over Rs. 15,000</p>
+    </div>
+
+    <!-- Sticky Header -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="header-left">
+                <button class="icon-btn menu-toggle" aria-label="Menu" id="menu-btn">
+                    <i data-lucide="menu"></i>
+                </button>
+                <nav class="desktop-nav">
+                    <a href="#">Fragrances</a>
+                    <a href="#">Collections</a>
+                    <a href="#">About Us</a>
+                </nav>
+            </div>
+            
+            <div class="header-center">
+                <a href="#" class="logo">ORBAAT</a>
+            </div>
+            
+            <div class="header-right">
+                <button class="icon-btn search-toggle" aria-label="Search" id="search-btn">
+                    <i data-lucide="search"></i>
+                </button>
+                <button class="icon-btn user-toggle" aria-label="Account" id="user-btn">
+                    <i data-lucide="user"></i>
+                </button>
+                <button class="icon-btn cart-toggle" aria-label="Cart" id="cart-btn">
+                    <i data-lucide="shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section (Carousel) -->
+        <section class="hero">
+            <div class="hero-slider" id="hero-slider">
+                <div class="hero-slide active">
+                    <img src="images/1.jpg" alt="Orbaat Signature Collection">
+                    <div class="hero-content">
+                        <h2>The Signature Collection</h2>
+                        <p>Discover the essence of modern luxury.</p>
+                        <a href="#shop" class="btn btn-primary">Shop Now</a>
+                    </div>
+                </div>
+                <div class="hero-slide">
+                    <img src="images/2.jpg" alt="Orbaat Exclusive Blends">
+                    <div class="hero-content">
+                        <h2>Exclusive Blends</h2>
+                        <p>Crafted for the discerning individual.</p>
+                        <a href="#shop" class="btn btn-primary">Discover</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Slider Controls -->
+            <button class="slider-btn prev" id="hero-prev" aria-label="Previous Slide"><i data-lucide="chevron-left"></i></button>
+            <button class="slider-btn next" id="hero-next" aria-label="Next Slide"><i data-lucide="chevron-right"></i></button>
+            <div class="slider-dots" id="hero-dots"></div>
+        </section>
+
+        <!-- Collections Section (Find Your Perfect Match) -->
+        <section class="collections-section" id="collections">
+            <div class="collections-header">
+                <h2>Find Your Perfect Match</h2>
+                <p>Explore our curated Collections — From Special Blends to Privé Collection to Exclusif Collection to Signature Collection to Hand Poured Candles & High Quality Attar Oils. We offer unique handcrafted blends to rare bold scents, timeless classics and luxury attars at unbeatable prices. 🖤</p>
+            </div>
+            
+            <div class="collections-grid-wrapper">
+                <!-- Optional navigation for collection if it becomes a slider on mobile, but CSS flex is robust enough -->
+                <div class="collections-grid">
+                    <!-- Collection 1 -->
+                    <a href="#" class="collection-card">
+                        <img src="images/724958551_18045834566623680_5271276858990457124_n.jpg" alt="Special Blends">
+                        <div class="collection-overlay"></div>
+                        <div class="collection-content">
+                            <div class="collection-title-wrap">
+                                <h3>Special</h3>
+                                <span>BLENDS</span>
+                            </div>
+                            <p>Unique, curated combinations of fragrances</p>
+                            <div class="collection-action">
+                                <i data-lucide="chevron-right-circle" class="action-icon"></i> <span class="action-text">discover</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Collection 2 -->
+                    <a href="#" class="collection-card">
+                        <img src="images/730640431_18047987222623680_6767897612740505802_n (1).jpg" alt="Privé Collection">
+                        <div class="collection-overlay"></div>
+                        <div class="collection-content">
+                            <div class="collection-title-wrap">
+                                <h3>Privé</h3>
+                                <span>COLLECTION</span>
+                            </div>
+                            <p>Rare, bold, and impossible to find</p>
+                            <div class="collection-action">
+                                <i data-lucide="chevron-right-circle" class="action-icon"></i> <span class="action-text">discover</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Collection 3 -->
+                    <a href="#" class="collection-card">
+                        <img src="images/740827881_18049350452623680_6855626099449525566_n.jpg" alt="Exclusif Collection">
+                        <div class="collection-overlay"></div>
+                        <div class="collection-content">
+                            <div class="collection-title-wrap">
+                                <h3>Exclusif</h3>
+                                <span>COLLECTION</span>
+                            </div>
+                            <p>High-end designer and niche scents</p>
+                            <div class="collection-action">
+                                <i data-lucide="chevron-right-circle" class="action-icon"></i> <span class="action-text">discover</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Grid Section -->
+        <section class="products-section" id="shop">
+            <div class="section-header">
+                <h2>Bestsellers</h2>
+                <a href="#" class="view-all">View All</a>
+            </div>
+            
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <img src="images/669473704_3558170867674380_7799459423115871424_n (1).jpg" alt="Velvet Oud" class="product-img primary">
+                        <img src="images/669727260_18036216317623680_4555223197181251153_n.jpg" alt="Velvet Oud Alt" class="product-img secondary">
+                        <div class="product-actions">
+                            <button class="btn btn-primary btn-quick-add">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Velvet Oud</h3>
+                        <p class="product-price">Rs. 8,500</p>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <img src="images/669727260_18036216317623680_4555223197181251153_n.jpg" alt="Midnight Rose" class="product-img primary">
+                        <div class="product-actions">
+                            <button class="btn btn-primary btn-quick-add">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Midnight Rose</h3>
+                        <p class="product-price">Rs. 6,200</p>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <img src="images/724714735_2869859486727616_8903438764686634634_n (1).jpg" alt="Santal Whisper" class="product-img primary">
+                        <div class="product-actions">
+                            <button class="btn btn-primary btn-quick-add">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Santal Whisper</h3>
+                        <p class="product-price">Rs. 12,500</p>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <img src="images/724958551_18045834566623680_5271276858990457124_n.jpg" alt="Amber Radiance" class="product-img primary">
+                        <div class="product-actions">
+                            <button class="btn btn-primary btn-quick-add">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Amber Radiance</h3>
+                        <p class="product-price">Rs. 9,000</p>
+                    </div>
+                </div>
+                
+                 <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <img src="images/730640431_18047987222623680_6767897612740505802_n (1).jpg" alt="Iris Bloom" class="product-img primary">
+                        <div class="product-actions">
+                            <button class="btn btn-primary btn-quick-add">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Iris Bloom</h3>
+                        <p class="product-price">Rs. 11,200</p>
+                    </div>
+                </div>
+                
+                 <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <img src="images/740827881_18049350452623680_6855626099449525566_n.jpg" alt="Celestial Woods" class="product-img primary">
+                        <div class="product-actions">
+                            <button class="btn btn-primary btn-quick-add">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Celestial Woods</h3>
+                        <p class="product-price">Rs. 14,000</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        
+        <!-- Info Section -->
+        <section class="info-banner">
+            <div class="info-content">
+                <h2>The Art of Perfumery</h2>
+                <p>Every bottle is a masterpiece, crafted with the finest ingredients sourced globally.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h3>ORBAAT</h3>
+                <p>Elevating the senses through masterfully crafted fragrances.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">All Fragrances</a></li>
+                    <li><a href="#">Best Sellers</a></li>
+                    <li><a href="#">New Arrivals</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Join Our List</h4>
+                <p>Subscribe for exclusive updates and offers.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Email address" required>
+                    <button type="submit" class="btn btn-primary">→</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ORBAAT Fragrances. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Overlay Backdrop -->
+    <div class="backdrop" id="backdrop"></div>
+
+    <!-- Mobile Menu Drawer -->
+    <div class="drawer drawer-left" id="menu-drawer">
+        <div class="drawer-header">
+            <h3>Menu</h3>
+            <button class="icon-btn close-drawer"><i data-lucide="x"></i></button>
+        </div>
+        <div class="drawer-content">
+            <ul class="mobile-nav-links">
+                <li><a href="#">Fragrances</a></li>
+                <li><a href="#">Collections</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Cart Drawer -->
+    <div class="drawer drawer-right" id="cart-drawer">
+        <div class="drawer-header">
+            <h3>Your Cart</h3>
+            <button class="icon-btn close-drawer"><i data-lucide="x"></i></button>
+        </div>
+        <div class="drawer-content empty-cart-msg">
+            <p>Your cart is currently empty.</p>
+            <button class="btn btn-primary" id="continue-shopping">Continue Shopping</button>
+        </div>
+    </div>
+    
+    <!-- Search Drawer -->
+    <div class="drawer drawer-top" id="search-drawer">
+        <div class="drawer-header search-header">
+            <form class="search-form">
+                <i data-lucide="search"></i>
+                <input type="text" placeholder="Search fragrances..." autofocus>
+            </form>
+            <button class="icon-btn close-drawer"><i data-lucide="x"></i></button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+</body>
+</html>
